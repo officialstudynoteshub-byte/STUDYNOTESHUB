@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDYNOTESHUB | Class 6-12 Resources</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com" rel="stylesheet">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-700">STUDYNOTESHUB</h1>
+            <div class="hidden md:flex space-x-6 font-semibold">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#classes" class="hover:text-blue-600">Classes</a>
+                <a href="#pricing" class="hover:text-blue-600">Pricing</a>
+            </div>
+            <button class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-20 px-4 text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Your Ultimate Study Companion</h2>
+        <p class="text-xl mb-8 text-blue-100">Handwritten Notes, Video Solutions & Past 5 Year Papers for Class 6th to 12th.</p>
+        <a href="#pricing" class="bg-yellow-400 text-blue-900 px-8 py-3 rounded-lg font-bold text-lg hover:bg-yellow-300">Start Learning Now</a>
+    </header>
+
+    <!-- Features -->
+    <section class="py-16 container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
+            <i class="fas fa-video text-4xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">Video Solutions</h3>
+            <p class="text-gray-600">Topic-wise explanation & textbook solutions.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
+            <i class="fas fa-book-open text-4xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">Expert Notes</h3>
+            <p class="text-gray-600">Handwritten & Computerized notes for quick revision.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100">
+            <i class="fas fa-file-alt text-4xl text-blue-500 mb-4"></i>
+            <h3 class="text-xl font-bold mb-2">5-Year Papers</h3>
+            <p class="text-gray-600">Solved previous year papers & self-made tests.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Select Your Class & Plan</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Class 6-8 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-500 card-hover text-center">
+                    <h3 class="text-2xl font-bold mb-4">Class 6th to 8th</h3>
+                    <div class="mb-4">
+                        <span class="text-4xl font-bold">₹199</span><span class="text-gray-500">/month</span>
+                        <p class="text-blue-600 font-semibold mt-2">OR ₹1,999/year</p>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8 text-gray-600">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Explanation Videos</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Handwritten Notes</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Past 5 Year Papers</li>
+                    </ul>
+                    <button class="w-full py-3 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700">Subscribe Now</button>
+                </div>
+
+                <!-- Class 9 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-500 card-hover text-center">
+                    <h3 class="text-2xl font-bold mb-4">Class 9th</h3>
+                    <div class="mb-4">
+                        <span class="text-4xl font-bold">₹299</span><span class="text-gray-500">/month</span>
+                        <p class="text-blue-600 font-semibold mt-2">OR ₹2,999/year</p>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8 text-gray-600">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Full Syllabus Videos</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Computerized Notes</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Sample Papers</li>
+                    </ul>
+                    <button class="w-full py-3 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700">Subscribe Now</button>
+                </div>
+
+                <!-- Class 10 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-yellow-500 card-hover text-center relative">
+                    <span class="absolute top-0 right-0 bg-yellow-500 text-white px-4 py-1 text-sm font-bold rounded-bl-lg">POPULAR</span>
+                    <h3 class="text-2xl font-bold mb-4">Class 10th</h3>
+                    <div class="mb-4">
+                        <span class="text-4xl font-bold">₹399</span><span class="text-gray-500">/month</span>
+                        <p class="text-blue-600 font-semibold mt-2">OR ₹3,999/year</p>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8 text-gray-600">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Board Special Content</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Handwritten + Digital Notes</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Past 5 Year Papers</li>
+                    </ul>
+                    <button class="w-full py-3 bg-yellow-500 text-white rounded-lg font-bold hover:bg-yellow-600">Subscribe Now</button>
+                </div>
+
+                <!-- Class 11 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-500 card-hover text-center">
+                    <h3 class="text-2xl font-bold mb-4">Class 11th</h3>
+                    <div class="mb-4">
+                        <span class="text-4xl font-bold">₹499</span><span class="text-gray-500">/month</span>
+                        <p class="text-blue-600 font-semibold mt-2">OR ₹4,999/year</p>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8 text-gray-600">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Subject-wise Experts</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Detailed Notes</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Practice Tests</li>
+                    </ul>
+                    <button class="w-full py-3 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700">Subscribe Now</button>
+                </div>
+
+                <!-- Class 12 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-red-500 card-hover text-center">
+                    <h3 class="text-2xl font-bold mb-4">Class 12th</h3>
+                    <div class="mb-4">
+                        <span class="text-4xl font-bold">₹599</span><span class="text-gray-500">/month</span>
+                        <p class="text-blue-600 font-semibold mt-2">OR ₹5,999/year</p>
+                    </div>
+                    <ul class="text-left space-y-3 mb-8 text-gray-600">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Premium Video Content</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Self-Made Guess Papers</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Past 5 Year Solved Papers</li>
+                    </ul>
+                    <button class="w-full py-3 bg-red-600 text-white rounded-lg font-bold hover:bg-red-700">Subscribe Now</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-xl font-bold mb-4">STUDYNOTESHUB</p>
+            <p class="text-gray-400">Education for Everyone. Access quality notes anywhere.</p>
+            <div class="mt-8 pt-8 border-t border-gray-800">
+                <p>&copy; 2024 STUDYNOTESHUB. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
